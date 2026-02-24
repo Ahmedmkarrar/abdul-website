@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0A0A0A;
+  --color-foreground: #FFFFFF;
+  --color-gold: #C9A84C;
+  --color-gold-light: #D4B56A;
+  --color-gold-dim: rgba(201, 168, 76, 0.12);
+  --color-muted: #6B7280;
+  --color-subtle: #9CA3AF;
+  --color-card: #111111;
+  --color-card-hover: #161616;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-border-gold: rgba(201, 168, 76, 0.25);
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-inter);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0A0A0A;
+  color: #FFFFFF;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.25);
+  color: #FFFFFF;
+}
+
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+/* Subtle gold glow on focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid rgba(201, 168, 76, 0.5);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
